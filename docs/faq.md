@@ -43,7 +43,7 @@ you need to know nothing.
 Nothing.
 
 We will be using the UMS laptops, the printed booklets of
-['Arduino för ungdomar' booklets](https://richelbilderbeek.github.io/arduino_foer_ungdomar/)
+['Arduino för ungdomar'](https://richelbilderbeek.github.io/arduino_foer_ungdomar/)
 and the Arduino Uno's from the Saturday courses.
 All of these are present at UMS.
 
@@ -70,7 +70,8 @@ Questions can be asked in Swedish too.
 ## Why is the workshop in English when the booklets are in Swedish?
 
 Because the
-['Arduino för ungdomar' booklets](https://richelbilderbeek.github.io/arduino_foer_ungdomar/)
+['Arduino för ungdomar'](https://richelbilderbeek.github.io/arduino_foer_ungdomar/)
+booklets
 are available digitally and hence can be translated automatically
 in any modern internet browser.
 
